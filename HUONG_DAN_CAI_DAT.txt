@@ -1,0 +1,40 @@
+================================================================
+  LITTLE JAPANESE - HƯỚNG DẪN CÀI ĐẶT ỨNG DỤNG PWA (v2)
+================================================================
+
+Bộ file PWA bao gồm:
+- index.html        : Ứng dụng học tiếng Nhật (đã tối ưu tràn viền iOS PWA + nút Cài app)
+- manifest.json     : Cấu hình tên, biểu tượng, màu nền #365947, chế độ toàn màn hình
+- sw.js             : Service Worker (v2) giúp chạy mượt và dùng được khi mất mạng (offline)
+- icons/            : Bộ biểu tượng sắc nét cho iPhone, iPad, Android và máy tính
+
+----------------------------------------------------------------
+BƯỚC 1: ĐƯA LÊN MẠNG MIỄN PHÍ (CHỈ MẤT 10 GIÂY)
+----------------------------------------------------------------
+* Lưu ý: PWA bắt buộc phải mở qua đường dẫn HTTPS (hoặc localhost),
+  không thể cài trực tiếp khi mở file dạng file:/// trên máy.
+
+Cách nhanh nhất (Netlify Drop - Miễn phí):
+1. Giải nén file Little_Japanese_PWA-v2.zip thành thư mục Little_Japanese_PWA.
+2. Mở trang: https://app.netlify.com/drop
+3. Kéo thả cả thư mục Little_Japanese_PWA vào trang web.
+4. Nhận link HTTPS (ví dụ: https://ten-cua-ban.netlify.app).
+
+(Hoặc bạn có thể tải các file trong thư mục lên GitHub Pages / Vercel).
+
+----------------------------------------------------------------
+BƯỚC 2: CÀI ĐẶT THÀNH APP TRÊN CÁC THIẾT BỊ
+----------------------------------------------------------------
+1. Trên iPhone / iPad (Safari):
+   - Mở link HTTPS bằng trình duyệt Safari.
+   - Chạm nút Chia sẻ (biểu tượng ô vuông có mũi tên lên).
+   - Chọn "Thêm vào MH chính" (Add to Home Screen) -> bấm "Thêm".
+
+2. Trên Máy tính (Chrome / Edge):
+   - Mở link HTTPS.
+   - Bấm nút "📲 Cài app" ở góc dưới bên phải (hoặc biểu tượng cài đặt
+     trên thanh địa chỉ trình duyệt) -> chọn "Cài đặt".
+
+3. Trên Android (Chrome):
+   - Mở link HTTPS -> bấm nút "📲 Cài app" ở góc dưới bên phải
+     hoặc menu ⋮ -> "Cài đặt ứng dụng".
